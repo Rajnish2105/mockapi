@@ -1,0 +1,9 @@
+{
+  users: [
+    {
+      "id": "1",
+      "name": "Rajnish",
+      "email": "raj21chahar@gmail.com",
+    },
+  ],
+}
